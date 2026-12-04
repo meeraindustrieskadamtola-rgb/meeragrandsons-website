@@ -291,7 +291,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     <div class="rv"><h3>Factory price</h3><p>No extra layer of long-distance freight and dealer margin.</p></div>
     <div class="rv"><h3>Safe handling</h3><p>Coils and bundles moved by EOT crane and loaded straight onto your truck.</p></div>
     <div class="rv"><h3>Project supply</h3><p>Planned deliveries with agreed specification for plants, mines and contractors.</p></div>
-    <div class="rv"><h3>Proper billing</h3><p>GST invoice with every order. Registered MSME unit for vendor lists and tenders.</p></div>
+    <div class="rv"><h3>Proper billing</h3><p>GST invoice with every order.</p></div>
   </div>
 </div></section>
 
@@ -395,7 +395,6 @@ details p{margin:0 0 16px;color:var(--soft)}
       <div><b>Call / WhatsApp</b><a href="tel:+917987119137">+91 79871 19137</a><br><a href="tel:+918720005764">+91 87200 05764</a></div>
       <div><b>Email</b><a href="mailto:meeraindustrieskadamtola@gmail.com" style="overflow-wrap:anywhere">meeraindustrieskadamtola@gmail.com</a></div>
       <div><b>Factory</b><span>Plot No. 98 &amp; 99, Industrial Area Phase II, NH-43, Kadamtola, Dist. Anuppur, Madhya Pradesh 484444</span><br><a href="https://www.google.com/maps/search/?api=1&amp;query=Plot+98+99+Industrial+Area+Phase+2+Kadamtola+Anuppur+Madhya+Pradesh+484444" style="font-size:15px;color:var(--blue)">Get directions on Google Maps</a> &nbsp;·&nbsp; <a href="https://maps.apple/p/Z6jvDxhxXxc7Zf" style="font-size:15px;color:var(--blue)">Exact factory pin</a></div>
-      <div><b>Registrations</b><span>GSTIN 23CBJPJ6267Q1ZZ</span><br><span>Udyam UDYAM-MP-03-0008903</span></div>
     </div>
   </div>
 </div></section>
@@ -461,7 +460,7 @@ const tick=now=>{
  requestAnimationFrame(tick)};
 if(still)strips.forEach(r=>r.setAttribute('opacity',1));else requestAnimationFrame(tick);
 
-const TICK=['Dispatch in 24–48 hours','Cut to any length','Meera Kavach · TATA · JSW · Apollo','0.30 to 0.80 mm','GST billing','MSME registered unit','Delivery across MP & CG'];
+const TICK=['Dispatch in 24–48 hours','Cut to any length','Meera Kavach · TATA · JSW · Apollo','0.30 to 0.80 mm','GST billing','Delivery across MP & CG'];
 $('tick').innerHTML=TICK.concat(TICK).map(t=>`<span>${t}</span>`).join('');
 
 const ICON={
@@ -495,7 +494,7 @@ const FAQ=[
 ['Can I get different lengths in one order?','Yes. Give us the list of lengths and quantities; each sheet is cut to size and bundled with labels.'],
 ['How is the rate worked out?','Sheets are priced per kilogram or per tonne, based on brand, thickness and coating. Use the calculator above for a rough weight, then ask us for the day\'s rate.'],
 ['Do you deliver to my site?','Yes, across Madhya Pradesh and Chhattisgarh. Freight depends on distance and load. You can also collect from the factory on NH-43.'],
-['Do you give a GST bill?','Yes, every order is billed with GST. We are a registered MSME (Udyam) unit.']];
+['Do you give a GST bill?','Yes, every order is billed with GST.']];
 $('faqs').innerHTML=FAQ.map(([q,a])=>`<details class="rv"><summary>${q}</summary><p>${a}</p></details>`).join('');
 
 const s=$('mapsvg');
